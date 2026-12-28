@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 600" preserveAspectRatio="none">
+<defs>
+<linearGradient id="hill" x2="0" y2="1"><stop stop-color="#f1d39d"/><stop offset="1" stop-color="#fff7e6"/></linearGradient>
+<g id="town" fill="currentColor">
+<path d="M0 120V65H25V55H51V36a23 23 0 0 1 46 0v20h13v-9h20v9h20v17h22V36h17v40h17V55h27a12 12 0 0 1 24 0h28V40h26v28h18v-7h36v59Z"/>
+<path d="M172 36q8-33 17 0M73 15V6" stroke="currentColor" stroke-width="2"/>
+<path stroke="#fffae9" stroke-opacity=".8" stroke-width="5" stroke-dasharray="4 9" d="M13 83h137m70-11h90M64 47h23m200 7h20"/>
+</g>
+<path id="tree" d="M0 0Q-24-3 -3-118Q0-140 4-115Q25-4 0 0" fill="currentColor"/>
+<g id="trees"><use href="#tree"/><use href="#tree" transform="translate(24 8) scale(.66)"/><use href="#tree" transform="translate(-21 -7) scale(.78)"/></g>
+<g id="leaf"><path d="M0 0Q-2-42-22-54Q-28-20 0 0M2-10Q10-45 38-47Q32-21 2-10" fill="currentColor"/></g>
+<g id="branch" color="#84916a"><path d="M0 0Q72-110 213-155" fill="none" stroke="currentColor" stroke-width="4"/>
+<use href="#leaf" transform="translate(32 -42) rotate(42)"/><use href="#leaf" transform="translate(69 -77) rotate(48)"/><use href="#leaf" transform="translate(110 -104) rotate(56)"/><use href="#leaf" transform="translate(155 -132) rotate(63) scale(.87)"/><use href="#leaf" transform="translate(197 -149) rotate(69) scale(.74)"/>
+</g>
+</defs>
+<path fill="#f8e8c9" d="M0 207Q214 292 415 341T912 433Q1280 455 1600 260V600H0Z"/>
+<g color="#efdab1"><use href="#town" x="0" y="189"/><use href="#town" x="330" y="250"/><use href="#town" x="1300" y="280"/></g>
+<path fill="url(#hill)" d="M0 260Q220 280 450 384T1000 490Q1320 465 1600 322V600H0Z"/>
+<g color="#ddb77d"><use href="#town" transform="translate(-50 300) scale(1.3)"/><use href="#town" x="350" y="360"/><use href="#town" x="1350" y="380"/></g>
+<g color="#bfb584"><use href="#trees" x="138" y="394"/><use href="#trees" x="1448" y="457"/><use href="#trees" x="616" y="485"/></g>
+<path fill="#dcd4a8" d="M0 353Q370 496 712 463T1110 505Q1450 451 1600 419V600H0Z"/>
+<path fill="#adb18b" d="M0 450Q155 400 377 505T890 541Q1410 488 1600 445V600H0Z"/>
+<path fill="#889d84" d="M0 472Q401 500 559 584Q1070 470 1300 535Q1490 559 1600 487V600H0Z"/>
+<use href="#branch" transform="translate(-20 575) rotate(-12) scale(1.25)" color="#436459"/>
+<use href="#branch" transform="translate(1630 595) scale(-1.23 1.23)"/>
+<path fill="#52786a" d="M0 505Q317 600 940 585T1600 540V600H0Z"/>
+</svg>
